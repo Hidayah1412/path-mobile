@@ -244,7 +244,8 @@ class _RegisteredClassesSectionState extends State<RegisteredClassesSection> {
     if (ctrl == null) return _fallbackClasses;
     final enrolled = ctrl.listKelas.where((k) => !k.guru).toList();
     return [
-      for (final kelas in enrolled) kelas.toClassItem(),
+      for (var i = 0; i < enrolled.length; i++)
+        enrolled[i].toClassItem(coverIndex: i),
     ];
   }
 
@@ -315,6 +316,7 @@ class _RegisteredClassesSectionState extends State<RegisteredClassesSection> {
             title: 'Kelas $code',
             grade: 'Kelas X',
             teacher: 'Pengajar',
+            coverIndex: _fallbackClasses.length,
             code: code,
           ),
         );
