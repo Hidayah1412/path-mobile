@@ -272,10 +272,10 @@ abstract final class AppTheme {
         selectedItemColor: AppColors.color1,
         unselectedItemColor: AppColors.secondaryText,
         selectedLabelStyle: TextStyle(
-          fontSize: 14,
+          fontSize: 13.5,
           fontWeight: FontWeight.w600,
         ),
-        unselectedLabelStyle: TextStyle(fontSize: 13.5),
+        unselectedLabelStyle: TextStyle(fontSize: 13),
       ),
       inputDecorationTheme: const InputDecorationTheme(
         labelStyle: TextStyle(fontSize: 15.5, color: AppColors.secondaryText),

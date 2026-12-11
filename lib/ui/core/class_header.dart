@@ -12,6 +12,7 @@ class ClassDetailHeader extends StatelessWidget {
   final ClassItem classData;
   final String? baseUrl;
   final bool showCodePill;
+  final VoidCallback? onCodePillTap;
   final VoidCallback? onEditClass;
   final VoidCallback? onChangeBanner;
   final VoidCallback? onChangePengampu;
@@ -22,6 +23,7 @@ class ClassDetailHeader extends StatelessWidget {
     required this.classData,
     this.baseUrl,
     this.showCodePill = false,
+    this.onCodePillTap,
     this.onEditClass,
     this.onChangeBanner,
     this.onChangePengampu,
@@ -103,7 +105,7 @@ class ClassDetailHeader extends StatelessWidget {
                                 if (showCodePill &&
                                     classData.code.trim().isNotEmpty)
                                   InkWell(
-                                    onTap: () => _copyCode(context),
+                                    onTap: onCodePillTap ?? () => _copyCode(context),
                                     borderRadius: BorderRadius.circular(20),
                                     child: _HeaderGlassBadge(
                                       icon: Icons.key_outlined,

@@ -181,11 +181,11 @@ class _LayoutScreenState extends State<LayoutScreen> {
                   selectedItemColor: AppColors.color1,
                   unselectedItemColor: AppColors.secondaryText,
                   selectedFontSize: isNarrow
-                      ? (hasFiveTabs ? 10.5 : 11.5)
-                      : (hasFiveTabs ? 11.5 : 12.5),
+                      ? (hasFiveTabs ? 11.5 : 12.5)
+                      : (hasFiveTabs ? 12.5 : 13.5),
                   unselectedFontSize: isNarrow
-                      ? (hasFiveTabs ? 10 : 11)
-                      : (hasFiveTabs ? 11 : 12),
+                      ? (hasFiveTabs ? 11 : 12)
+                      : (hasFiveTabs ? 12 : 13),
                   iconSize: isNarrow ? (hasFiveTabs ? 20 : 22) : 24,
                   items: [
                     for (final dest in _destinations)
@@ -234,12 +234,12 @@ class _LayoutScreenState extends State<LayoutScreen> {
                               color: AppColors.secondaryText,
                             ),
                             selectedLabelTextStyle: TextStyle(
-                              fontSize: extended ? 14 : 12.5,
+                              fontSize: extended ? 15.5 : 13.5,
                               color: AppColors.color1,
                               fontWeight: FontWeight.w600,
                             ),
                             unselectedLabelTextStyle: TextStyle(
-                              fontSize: extended ? 14 : 12.5,
+                              fontSize: extended ? 15.5 : 13.5,
                               color: AppColors.secondaryText,
                             ),
                             destinations: [
@@ -249,55 +249,6 @@ class _LayoutScreenState extends State<LayoutScreen> {
                                   label: Text(dest.label),
                                 ),
                             ],
-                            trailing: widget.isAdmin
-                                ? Expanded(
-                                    child: Align(
-                                      alignment: Alignment.bottomCenter,
-                                      child: Padding(
-                                        padding: const EdgeInsets.only(
-                                          bottom: 16,
-                                        ),
-                                        child: extended
-                                            ? Tooltip(
-                                                message: 'Keluar',
-                                                child: TextButton.icon(
-                                                  key: const Key(
-                                                    'admin_navbar_logout_button',
-                                                  ),
-                                                  onPressed: () =>
-                                                      _confirmLogout(context),
-                                                  icon: const Icon(
-                                                    Icons.logout,
-                                                    size: 20,
-                                                    color: AppColors.error,
-                                                  ),
-                                                  label: const Text(
-                                                    'Keluar',
-                                                    style: TextStyle(
-                                                      fontSize: 15.5,
-                                                      color: AppColors.error,
-                                                      fontWeight:
-                                                          FontWeight.w600,
-                                                    ),
-                                                  ),
-                                                ),
-                                              )
-                                            : IconButton(
-                                                key: const Key(
-                                                  'admin_navbar_logout_button',
-                                                ),
-                                                onPressed: () =>
-                                                    _confirmLogout(context),
-                                                tooltip: 'Keluar',
-                                                icon: const Icon(
-                                                  Icons.logout,
-                                                  color: AppColors.error,
-                                                ),
-                                              ),
-                                      ),
-                                    ),
-                                  )
-                                : null,
                           ),
                         ),
                       );

@@ -736,7 +736,7 @@ class _EditKelasDialogState extends State<_EditKelasDialog> {
                     const Text(
                       'Banner Kelas',
                       style: TextStyle(
-                        fontSize: 12,
+                        fontSize: 13.5,
                         fontWeight: FontWeight.w500,
                         color: AppColors.secondaryText,
                       ),
@@ -750,7 +750,7 @@ class _EditKelasDialogState extends State<_EditKelasDialog> {
                         });
                       },
                       icon: const Icon(Icons.shuffle_rounded, size: 15),
-                      label: const Text('Acak', style: TextStyle(fontSize: 12)),
+                      label: const Text('Acak', style: TextStyle(fontSize: 13.5)),
                       style: TextButton.styleFrom(
                         visualDensity: VisualDensity.compact,
                         padding: const EdgeInsets.symmetric(horizontal: 6),

@@ -397,7 +397,10 @@ class _PengajarDetailScreenState extends State<PengajarDetailScreen> {
                       child: ClassDetailHeader(
                         classData: _class,
                         baseUrl: widget.controller?.baseUrl,
-                        showCodePill: _isGuru,
+                        showCodePill: true,
+                        onCodePillTap: _isGuru
+                            ? () => showClassCodeDialog(context, _class)
+                            : null,
                         onEditClass: _isGuru ? _editKelas : null,
                         onChangeBanner: canManageClass ? _changeBanner : null,
                       ),

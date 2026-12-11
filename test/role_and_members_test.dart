@@ -14,7 +14,6 @@ import 'package:path_mobile/ui/kelas/kelas_controller.dart';
 import 'package:path_mobile/ui/kelas/kelas_screen.dart';
 import 'package:path_mobile/ui/pengajar/pengajar_controller.dart';
 import 'package:path_mobile/ui/pengajar/pengajar_screen.dart';
-import 'package:path_mobile/ui/pengajar/pengajar_widgets.dart';
 import 'package:path_mobile/utils/http_client.dart';
 
 HttpClient _createMixedRoleClient({bool ignoreQueryFilter = false}) {
@@ -247,8 +246,7 @@ void main() {
         await tester.pumpAndSettle();
 
         expect(find.text('Buat Materi'), findsNothing);
-        expect(find.text('Kode: ${nonGuruClass.code}'), findsNothing);
-        expect(find.byType(ClassCodeCard), findsNothing);
+        expect(find.text('Kode kelas'), findsNothing);
         expect(find.byIcon(Icons.more_vert), findsNothing);
         expect(find.text('Materi Pertama'), findsOneWidget);
 
@@ -292,8 +290,7 @@ void main() {
         await tester.pumpAndSettle();
 
         expect(find.text('Buat Materi'), findsOneWidget);
-        expect(find.text('Kode: MAT202'), findsOneWidget);
-        expect(find.byType(ClassCodeCard), findsNothing);
+        expect(find.text('Kode kelas'), findsOneWidget);
 
         await tester.tap(find.text('Tugas'));
         await tester.pumpAndSettle();
